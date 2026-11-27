@@ -52,14 +52,12 @@ FocusX/
 │       ├── ADLaMDisplay-Regular.ttf
 │       └── ADLaMDisplay-OFL.txt
 └── docs/
-    ├── guida-sviluppo.md
-    └── documentazione.md
+    └── spiegazione-codice.md   Come funziona il codice JavaScript, con schemi
 ```
 
 ## Documentazione
 
-- [Guida allo sviluppo](docs/guida-sviluppo.md): organizzazione del codice, scelte e verifiche manuali.
-- [Come scrivere e mantenere la documentazione](docs/documentazione.md): dove conservare le spiegazioni e quali convenzioni seguire.
+- [Come funziona il codice JavaScript](docs/spiegazione-codice.md): la logica del timer e dell'obiettivo nella Home, spiegata in modo semplice e con due schemi.
 
 ## Funzioni da sviluppare
 
@@ -74,7 +72,7 @@ Questa lista descrive il lavoro previsto, non funzionalità già disponibili.
 
 Per segnalare un problema, apri una [issue nel repository](https://github.com/Alexandru-Botez/FocusX/issues).
 Indica i passaggi per riprodurlo, il risultato atteso, quello ottenuto e il browser usato.
-Per una modifica al codice, segui la guida allo sviluppo e aggiorna la documentazione interessata.
+Per una modifica al codice, aggiorna anche la documentazione interessata.
 
 ## Licenze
 
